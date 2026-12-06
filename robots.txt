@@ -1,1 +1,4 @@
-User-agent: *\nAllow: /\nSitemap: https://tau-fan-wiki.github.io/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://tau-fan-wiki.github.io/sitemap.xml
